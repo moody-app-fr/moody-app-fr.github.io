@@ -57,6 +57,8 @@ h2 { font-size:clamp(26px,3.4vw,36px); line-height:1.15; letter-spacing:-.6px; c
 .liens a { color:var(--violet); text-decoration:none; }
 .doc.principal .liens a { color:var(--orange); }
 .liens a:hover { text-decoration:underline; }
+.doc.nouveau { border-color:var(--rose); background:linear-gradient(160deg,#FFF5FA,#F6F3FC); }
+.tag-nouveau { align-self:flex-start; font-size:12px; font-weight:700; letter-spacing:.06em; color:#fff; border-radius:999px; padding:3px 12px; margin-bottom:4px; }
 
 .ecrans { display:grid; grid-template-columns:repeat(5,1fr); gap:16px; }
 .ecrans a { text-decoration:none; color:var(--nuit); font-size:14px; }
@@ -124,7 +126,7 @@ footer .cols a:hover { text-decoration:underline; }
     <div class="hero-inner">
       <div>
         <h1>Partager son humeur, pas sa vitrine.</h1>
-        <p>Bienvenue dans l'espace presse de Moudie, le réseau social français qui ne vous demande pas d'être parfait. Tout ce qu'il faut pour écrire sur nous est ici, en libre téléchargement.</p>
+        <p>Bienvenue dans l'espace presse de Moudie, le réseau social né en France qui ne vous demande pas d'être parfait, désormais disponible en Belgique et en Suisse. Tout ce qu'il faut pour écrire sur nous est ici, en libre téléchargement.</p>
         <a class="btn grad" href="assets/kit-presse-moudie.zip" download>Télécharger le kit complet (ZIP)</a>
         <a class="btn secondaire" href="assets/moudie-dossier-de-presse.pdf" target="_blank">Dossier de presse (PDF)</a>
       </div>
@@ -143,14 +145,16 @@ footer .cols a:hover { text-decoration:underline; }
       <div class="bar grad"></div>
       <h2>Moudie en bref</h2>
       <p class="lead">Une application mobile pour partager son humeur du jour avec ses proches, puis se retrouver en vrai.</p>
-      <p>Pas de likes à collectionner, pas d'inconnus, pas de mise en scène : on choisit une humeur, on ajoute un selfie ou une vidéo ronde de 3 secondes à gratter si on en a envie, et on la partage avec un cercle de 50 personnes au maximum. Avec la fonction « Se retrouver », un proche qui passe dans le coin peut nous rejoindre grâce à l'itinéraire.</p>
-      <p>Les proches réagissent par un commentaire, un message vocal, un appel, ou en répondant directement par un mood.</p>
-      <p>Conçue et développée en France par Grégory Delaroche-Vernet, père de quatre enfants, Moudie est disponible gratuitement sur l'App Store et Google Play.</p>
+      <p>Pas de likes à collectionner, pas d'inconnus, pas de mise en scène : on choisit une humeur, on ajoute si on en a envie une photo ou une vidéo ronde de 3 secondes, à gratter ou non, et on la partage avec un cercle de 50 personnes au maximum. Avec la fonction « Se retrouver », un proche qui passe dans le coin peut nous rejoindre grâce à l'itinéraire.</p>
+      <p>Les proches réagissent par un message, un vocal, un appel, ou en répondant directement par un mood. Les conversations s'effacent chaque jour à 6 h : rien ne s'accumule. Et pour prendre des nouvelles, un « Comment ça va, vraiment ? » invite un proche à répondre par un mood.</p>
+      <p>Conçue et développée en France par Grégory Delaroche-Vernet, père de quatre enfants, Moudie est disponible gratuitement sur l'App Store et Google Play, en France, en Belgique et en Suisse.</p>
     </div>
     <div class="faits">
       <div class="fait"><b>44+1</b><span>humeurs illustrées, dont une à inventer soi-même</span></div>
       <div class="fait"><b>50</b><span>proches au maximum dans son cercle</span></div>
       <div class="fait"><b>15 ans</b><span>âge minimum pour s'inscrire</span></div>
+      <div class="fait"><b>3 pays</b><span>France, Belgique et Suisse</span></div>
+      <div class="fait"><b>6 h</b><span>chaque matin, les conversations s'effacent</span></div>
       <div class="fait"><b>France</b><span>serveurs et base de données hébergés en France</span></div>
     </div>
   </div>
@@ -207,8 +211,9 @@ footer .cols a:hover { text-decoration:underline; }
   <div class="wrap">
     <div class="bar grad"></div>
     <h2>Dossier et communiqués</h2>
-    <p class="intro">Le communiqué de lancement existe en plusieurs versions, chacune pensée pour un type de média. Chaque document est disponible en PDF et en Word.</p>
+    <p class="intro">Le dernier communiqué, puis le communiqué de lancement, qui existe en plusieurs versions pensées chacune pour un type de média. Chaque document est disponible en PDF et en Word.</p>
     <div class="docs">
+      <div class="doc nouveau"><span class="tag-nouveau grad">NOUVEAU · DÉCEMBRE 2026</span><h3>Moudie arrive en Belgique et en Suisse</h3><p>Les Belges et les Suisses peuvent désormais créer leur cercle, et découvrir la photo et la vidéo « à gratter », la fonction préférée des utilisateurs. Avec le visuel de l'annonce.</p><div class="liens"><a href="assets/communiques/7_Moudie_Communique_Belgique_Suisse.pdf" target="_blank">PDF</a><a href="assets/communiques/7_Moudie_Communique_Belgique_Suisse.docx" download>Word</a><a href="assets/moudie-ouverture-belgique-suisse-4x5.png" download>Visuel (PNG)</a></div></div>
       <div class="doc principal"><h3>Dossier de presse</h3><p>Présentation complète, fonctionnalités, engagements, portrait du fondateur et questions fréquentes.</p><div class="liens"><a href="assets/moudie-dossier-de-presse.pdf" target="_blank">PDF</a></div></div>
       <div class="doc"><h3>Communiqué de lancement</h3><p>La version générale, toutes thématiques confondues.</p><div class="liens"><a href="assets/communiques/0_Moudie_Communique_general.pdf" target="_blank">PDF</a><a href="assets/communiques/0_Moudie_Communique_general.docx" download>Word</a></div></div>
       <div class="doc"><h3>Version tech</h3><p>Fonctionnalités, choix techniques, OpenStreetMap et filtres en réalité augmentée.</p><div class="liens"><a href="assets/communiques/1_Moudie_Communique_Tech.pdf" target="_blank">PDF</a><a href="assets/communiques/1_Moudie_Communique_Tech.docx" download>Word</a></div></div>
