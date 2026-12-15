@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Moudie — Le réseau social limité à ton cercle proche</title>
-  <meta name="description" content="Moudie, le réseau social français limité à ton cercle proche : partage ton humeur du jour avec 50 proches au maximum. Sans likes, sans inconnus, sans pub. Gratuit sur iPhone et Android." />
+  <meta name="description" content="Moudie, le réseau social français limité à ton cercle proche : partage ton humeur du jour avec 50 proches au maximum. Sans likes, sans inconnus, sans pub. Gratuit sur iPhone et Android, en France, en Belgique et en Suisse." />
 
   <!-- Open Graph (aperçu lors du partage de lien) -->
   <meta property="og:title" content="Moudie — Le réseau social limité à ton cercle proche" />
@@ -35,7 +35,7 @@
         "email": "contact@moudie.app",
         "founder": { "@type": "Person", "name": "Grégory Delaroche-Vernet" },
         "sameAs": [
-          "https://apps.apple.com/fr/app/moudie/id6809138377",
+          "https://apps.apple.com/app/moudie/id6809138377",
           "https://play.google.com/store/apps/details?id=com.gregorydelaroche.moody"
         ]
       },
@@ -51,16 +51,17 @@
         "@type": "MobileApplication",
         "@id": "https://moudie.app/#app",
         "name": "Moudie",
-        "description": "Réseau social français pour partager son humeur du jour avec un cercle de 50 proches au maximum. Pas de likes, pas d'inconnus, pas de fil infini. Selfie ou vidéo de 3 secondes facultatifs, rendez-vous pour se retrouver en vrai, données hébergées en France.",
+        "description": "Réseau social français pour partager son humeur du jour avec un cercle de 50 proches au maximum. Pas de likes, pas d'inconnus, pas de fil infini. Photo ou vidéo de 3 secondes facultatives, à découvrir en grattant l'écran, messagerie entre proches effacée chaque matin, rendez-vous pour se retrouver en vrai, données hébergées en France. Disponible en France, en Belgique et en Suisse.",
         "applicationCategory": "SocialNetworkingApplication",
         "operatingSystem": "iOS, Android",
         "inLanguage": "fr-FR",
         "url": "https://moudie.app/",
         "installUrl": [
-          "https://apps.apple.com/fr/app/moudie/id6809138377",
+          "https://apps.apple.com/app/moudie/id6809138377",
           "https://play.google.com/store/apps/details?id=com.gregorydelaroche.moody"
         ],
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR",
+          "eligibleRegion": [ { "@type": "Country", "name": "FR" }, { "@type": "Country", "name": "BE" }, { "@type": "Country", "name": "CH" } ] },
         "author": { "@type": "Person", "name": "Grégory Delaroche-Vernet" },
         "publisher": { "@id": "https://moudie.app/#organization" }
       },
@@ -72,8 +73,12 @@
             "acceptedAnswer": { "@type": "Answer", "text": "Moudie est un réseau social français pour partager son humeur du jour avec ses proches, dans un cercle limité à 50 personnes. Pas de likes, pas d'inconnus, pas de fil infini : on dit simplement comment on va, et on voit comment vont les siens." } },
           { "@type": "Question", "name": "Moudie, c'est un nouveau BeReal ?",
             "acceptedAnswer": { "@type": "Answer", "text": "Non. Moudie ne demande pas de prouver ce qu'on fait, mais de dire comment on va. Le partage se fait à un cercle limité à 50 proches, la photo est facultative, et la fonction « Se retrouver » pousse à se voir en vrai." } },
-          { "@type": "Question", "name": "C'est quoi, la vidéo à gratter ?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Avec son mood, on peut filmer une vidéo ronde de 3 secondes, sans son. Ses proches la découvrent en grattant l'écran du doigt, puis elle se joue avec le jingle Moudie. On peut aussi l'envoyer en direct, sans carte à gratter." } },
+          { "@type": "Question", "name": "C'est quoi, le mood à gratter ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Avec son mood, on peut ajouter une photo ou une vidéo ronde de 3 secondes, sans son. Ses proches la découvrent en grattant l'écran du doigt, avec le jingle Moudie. On peut aussi l'envoyer en direct, sans carte à gratter." } },
+          { "@type": "Question", "name": "Moudie est-il disponible en Belgique et en Suisse ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Oui. Moudie est disponible en France, en Belgique et en Suisse : on s'inscrit avec un numéro de mobile français (+33), belge (+32) ou suisse (+41), et l'on peut réunir dans son cercle des proches des trois pays." } },
+          { "@type": "Question", "name": "Les messages sont-ils conservés ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Non. Les messages échangés entre proches, y compris les vocaux, s'effacent chaque matin à 6 h, de l'application comme du serveur. Rien ne s'accumule." } },
           { "@type": "Question", "name": "Moudie est-il gratuit ?",
             "acceptedAnswer": { "@type": "Answer", "text": "Oui. Moudie est gratuit sur l'App Store et sur Google Play, sans publicité, et les données des utilisateurs ne sont ni revendues ni exploitées à des fins publicitaires." } },
           { "@type": "Question", "name": "À partir de quel âge peut-on utiliser Moudie ?",
@@ -178,6 +183,7 @@
     .press-line { font-size: 13px; color: #8B7AA0; margin: -8px 0 18px; }
     .press-line a { color: #C4B5D4; text-decoration: none; border-bottom: 1px solid #3D2E50; }
     .press-line a:hover { color: #fff; border-bottom-color: #A78BFA; }
+    .country-line { font-size: 14px; color: #C4B5D4; font-weight: 500; margin: 0 0 14px; }
     .age-badge {
       display: inline-block;
       font-size: 12px;
@@ -301,6 +307,12 @@
     .faq details p { font-size: 16px; padding-bottom: 18px; margin: 0; }
     .faq a, .section a.inline { color: #A78BFA; }
 
+    /* Le mood à gratter : la vidéo de démonstration */
+    .scratch { display: grid; grid-template-columns: 260px 1fr; gap: 40px; align-items: center; max-width: 760px; margin: 0 auto; }
+    .scratch video { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 22px; background: #1A1025; box-shadow: 0 20px 60px rgba(139, 92, 246, 0.30); }
+    .scratch .grad-txt { background: linear-gradient(90deg, #A78BFA, #F472B6, #FB923C); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .scratch small { display: block; font-size: 13px; color: #8B7AA0; margin-top: 4px; }
+
     .final { text-align: center; }
     .final h2 { margin-bottom: 28px; }
     .final .cta-row { margin-bottom: 0; }
@@ -312,6 +324,9 @@
       .section h2 { font-size: 25px; }
       .moods { grid-template-columns: repeat(3, 1fr); gap: 18px 10px; }
       .points { grid-template-columns: 1fr; gap: 22px; }
+      .scratch { grid-template-columns: 1fr; gap: 28px; text-align: center; }
+      .scratch video { max-width: 260px; margin: 0 auto; }
+      .scratch p { margin-left: auto; margin-right: auto; }
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
@@ -342,7 +357,7 @@
         </a>
 
         <!-- App Store -->
-        <a href="https://apps.apple.com/fr/app/moudie/id6809138377" class="btn btn-store">
+        <a href="https://apps.apple.com/app/moudie/id6809138377" class="btn btn-store">
           <svg viewBox="0 0 384 512" fill="#E8E0F5" xmlns="http://www.w3.org/2000/svg">
             <path d="M318 268c-1-58 47-86 49-87-27-39-68-44-83-45-35-4-69 21-87 21-18 0-45-20-74-20-38 1-73 22-93 56-40 69-10 171 28 227 19 27 41 58 70 57 28-1 39-18 73-18 34 0 43 18 73 17 30-1 49-28 67-55 21-31 30-61 30-63-1-1-58-22-58-89zM261 82c15-19 26-45 23-71-22 1-49 15-65 34-14 16-27 43-24 68 25 2 50-13 66-31z"/>
           </svg>
@@ -351,6 +366,7 @@
       </div>
 
       <p class="press-line">Vu dans <a href="/presse/#retombees">Valeurs actuelles</a>, <a href="/presse/#retombees">Monde Numérique</a> et <a href="/presse/#retombees">Le Chesnaycourtois</a></p>
+      <p class="country-line">Disponible en France, en Belgique et en Suisse</p>
       <span class="age-badge">Recommandé à partir de 15 ans</span>
     </div>
   </header>
@@ -360,7 +376,7 @@
     <section class="section" id="presentation">
       <div class="container">
         <h2>Comment ça va, vraiment&nbsp;?</h2>
-        <p>Moudie est un réseau social français pour <strong>partager son humeur du jour avec ses proches</strong>. Pas de likes à collectionner, pas d'inconnus, pas de mise en scène&nbsp;: une humeur, un selfie ou une vidéo de 3 secondes si on en a envie, et un cercle de 50 personnes au maximum.</p>
+        <p>Moudie est un réseau social français pour <strong>partager son humeur du jour avec ses proches</strong>. Pas de likes à collectionner, pas d'inconnus, pas de mise en scène&nbsp;: une humeur, une photo ou une vidéo de 3 secondes si on en a envie, et un cercle de 50 personnes au maximum.</p>
         <p>Joyeux, fatigué, agacé ou franchement en mode flemme&nbsp;: toutes les humeurs sont légitimes, et aucune n'a besoin d'être parfaite. Et quand on est dans le coin, Moudie propose de se retrouver en vrai.</p>
       </div>
       <ul class="moods" aria-label="Quelques humeurs de Moudie">
@@ -374,15 +390,28 @@
       <p class="moods-note">44 humeurs illustrées, plus celle que tu inventes.</p>
     </section>
 
+    <!-- ===== LE MOOD À GRATTER ===== -->
+    <section class="section" id="a-gratter">
+      <div class="scratch">
+        <video src="/presse/assets/moudie-mood-a-gratter-demo.mp4" poster="/presse/assets/moudie-mood-a-gratter-demo.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Démonstration d'un mood vidéo à gratter"></video>
+        <div>
+          <h2>Ton mood, <span class="grad-txt">à gratter</span>.</h2>
+          <p>Ajoute une photo ou une vidéo ronde de 3 secondes à ton mood, et rends-la <strong>à gratter</strong>. Tes proches grattent l'écran du doigt, l'image apparaît peu à peu, et le jingle Moudie salue la découverte.</p>
+          <p>On ne fait pas défiler l'humeur de ses proches&nbsp;: on la découvre.</p>
+          <small>Vidéo de démonstration. Active le son pour entendre le jingle.</small>
+        </div>
+      </div>
+    </section>
+
     <!-- ===== COMMENT ÇA MARCHE ===== -->
     <section class="section" id="fonctionnement">
       <div class="container">
         <h2>Comment ça marche</h2>
         <ol class="steps">
           <li><b>Choisis ton humeur</b><span>Parmi 44 humeurs illustrées et rangées par familles, avec une intensité de 1 à 5, ou crée la tienne.</span></li>
-          <li><b>Ajoute un selfie ou une vidéo, si tu veux</b><span>Une vidéo ronde de 3 secondes, que tes proches découvrent en grattant l'écran. Rien n'est obligatoire.</span></li>
+          <li><b>Ajoute une photo ou une vidéo, si tu veux</b><span>Une photo ou une vidéo ronde de 3 secondes, à gratter ou non&nbsp;: tes proches la découvrent du bout du doigt. Rien n'est obligatoire.</span></li>
           <li><b>Partage-la à ton cercle</b><span>50 proches au maximum, jamais d'inconnus.</span></li>
-          <li><b>Réagis, parle, retrouve-toi</b><span>Commentaires, messages vocaux, appels, réponse par un mood, et un point de rendez-vous pour se voir.</span></li>
+          <li><b>Réagis, parle, retrouve-toi</b><span>Messages, vocaux, appels, réponse par un mood, et un point de rendez-vous pour se voir. Les conversations s'effacent chaque matin à 6&nbsp;h.</span></li>
         </ol>
       </div>
     </section>
@@ -394,6 +423,8 @@
         <dl class="points">
           <div><dt>Un cercle à taille humaine</dt><dd>50 proches au maximum. Pas de comptes publics, pas d'influenceurs, pas de fil infini.</dd></div>
           <div><dt>Se retrouver en vrai</dt><dd>Un point de rendez-vous, avec le trajet et l'heure d'arrivée de chacun. Ta position, seulement si tu le choisis.</dd></div>
+          <div><dt>«&nbsp;Comment ça va, vraiment&nbsp;?&nbsp;»</dt><dd>Demande des nouvelles à un proche&nbsp;: il te répond par un mood, rien qu'à toi.</dd></div>
+          <div><dt>Des conversations qui ne s'accumulent pas</dt><dd>Les messages entre proches s'effacent chaque matin à 6&nbsp;h. Pas d'archives, pas de pression.</dd></div>
           <div><dt>Sans pression</dt><dd>Aucune série de jours à tenir&nbsp;: sur Moudie, personne ne perd rien à faire une pause.</dd></div>
           <div><dt>Bienveillant</dt><dd>Dès 15 ans, blocage et signalement en un geste, tolérance zéro face aux contenus abusifs.</dd></div>
           <div><dt>Hébergé en France</dt><dd>Serveurs et base de données en France, cartographie libre OpenStreetMap.</dd></div>
@@ -408,7 +439,9 @@
         <h2>Questions fréquentes</h2>
         <details><summary>Qu'est-ce que Moudie&nbsp;?</summary><p>Moudie est un réseau social français pour partager son humeur du jour avec ses proches, dans un cercle limité à 50 personnes. Pas de likes, pas d'inconnus, pas de fil infini&nbsp;: on dit simplement comment on va, et on voit comment vont les siens.</p></details>
         <details><summary>Moudie, c'est un nouveau BeReal&nbsp;?</summary><p>Non. Moudie ne demande pas de prouver ce qu'on fait, mais de dire comment on va. Le partage se fait à un cercle limité à 50 proches, la photo est facultative, et la fonction «&nbsp;Se retrouver&nbsp;» pousse à se voir en vrai.</p></details>
-        <details><summary>C'est quoi, la vidéo à gratter&nbsp;?</summary><p>Avec ton mood, tu peux filmer une vidéo ronde de 3 secondes, sans son. Tes proches la découvrent en grattant l'écran du doigt, puis elle se joue avec le jingle Moudie. Tu peux aussi l'envoyer en direct, sans carte à gratter.</p></details>
+        <details><summary>C'est quoi, le mood à gratter&nbsp;?</summary><p>Avec ton mood, tu peux ajouter une photo ou une vidéo ronde de 3 secondes, sans son. Tes proches la découvrent en grattant l'écran du doigt, avec le jingle Moudie. Tu peux aussi l'envoyer en direct, sans carte à gratter. <a href="#a-gratter">Voir la démonstration</a>.</p></details>
+        <details><summary>Moudie est-il disponible en Belgique et en Suisse&nbsp;?</summary><p>Oui. Moudie est disponible en France, en Belgique et en Suisse&nbsp;: tu t'inscris avec un numéro de mobile français (+33), belge (+32) ou suisse (+41), et tu peux réunir dans ton cercle des proches des trois pays.</p></details>
+        <details><summary>Les messages sont-ils conservés&nbsp;?</summary><p>Non. Les messages échangés entre proches, y compris les vocaux, s'effacent chaque matin à 6&nbsp;h, de l'application comme du serveur. Rien ne s'accumule.</p></details>
         <details><summary>Moudie est-il gratuit&nbsp;?</summary><p>Oui. Moudie est gratuit sur l'App Store et sur Google Play, sans publicité, et les données des utilisateurs ne sont ni revendues ni exploitées à des fins publicitaires.</p></details>
         <details><summary>À partir de quel âge peut-on utiliser Moudie&nbsp;?</summary><p>Moudie est réservé aux personnes de 15 ans et plus. L'application intègre le blocage et le signalement en un geste, et applique une tolérance zéro face aux contenus abusifs. Voir aussi notre <a href="/securite-enfants.html">page sur la sécurité des enfants</a>.</p></details>
         <details><summary>Où sont stockées les données&nbsp;?</summary><p>Les serveurs applicatifs et la base de données de Moudie sont hébergés en France, et la cartographie utilise OpenStreetMap. Les sous-traitants techniques sont listés dans la <a href="/privacy.html">politique de confidentialité</a>.</p></details>
@@ -434,7 +467,7 @@
           </a>
 
           <!-- App Store -->
-          <a href="https://apps.apple.com/fr/app/moudie/id6809138377" class="btn btn-store">
+          <a href="https://apps.apple.com/app/moudie/id6809138377" class="btn btn-store">
             <svg viewBox="0 0 384 512" fill="#E8E0F5" xmlns="http://www.w3.org/2000/svg">
               <path d="M318 268c-1-58 47-86 49-87-27-39-68-44-83-45-35-4-69 21-87 21-18 0-45-20-74-20-38 1-73 22-93 56-40 69-10 171 28 227 19 27 41 58 70 57 28-1 39-18 73-18 34 0 43 18 73 17 30-1 49-28 67-55 21-31 30-61 30-63-1-1-58-22-58-89zM261 82c15-19 26-45 23-71-22 1-49 15-65 34-14 16-27 43-24 68 25 2 50-13 66-31z"/>
             </svg>
