@@ -307,11 +307,16 @@
     .faq details p { font-size: 16px; padding-bottom: 18px; margin: 0; }
     .faq a, .section a.inline { color: #A78BFA; }
 
-    /* Le mood à gratter : la vidéo de démonstration */
-    .scratch { display: grid; grid-template-columns: 260px 1fr; gap: 40px; align-items: center; max-width: 760px; margin: 0 auto; }
-    .scratch video { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 22px; background: #1A1025; box-shadow: 0 20px 60px rgba(139, 92, 246, 0.30); }
-    .scratch .grad-txt { background: linear-gradient(90deg, #A78BFA, #F472B6, #FB923C); -webkit-background-clip: text; background-clip: text; color: transparent; }
-    .scratch small { display: block; font-size: 13px; color: #8B7AA0; margin-top: 4px; }
+    /* Le mood à gratter : même bloc que sur la page presse */
+    .demo-wrap { max-width: 1000px; margin: 0 auto; padding: 0 20px; position: relative; z-index: 1; }
+    .demo { display: grid; grid-template-columns: 300px 1fr; gap: 48px; align-items: center; background: #16152B; border: 1px solid #2D2448; color: #fff; border-radius: 24px; padding: 36px; }
+    .demo video { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 18px; background: #0F0A1A; }
+    .demo .bar { width: 56px; height: 6px; border-radius: 6px; margin-bottom: 22px; background: linear-gradient(120deg, #4A7BD0, #7B4FD6 35%, #EC4899 70%, #F5A25D); }
+    .demo h2 { font-size: 30px; line-height: 1.2; font-weight: 700; color: #fff; letter-spacing: -0.4px; margin-bottom: 14px; }
+    .demo p { color: #D9D3F5; font-size: 17px; margin-bottom: 14px; max-width: none; }
+    .demo .dl { display: inline-block; color: #F5A25D; font-weight: 600; font-size: 15px; text-decoration: none; margin-top: 4px; }
+    .demo .dl:hover { text-decoration: underline; }
+    .demo small { display: block; color: #8C86AE; font-size: 13px; margin-top: 6px; }
 
     .final { text-align: center; }
     .final h2 { margin-bottom: 28px; }
@@ -324,9 +329,9 @@
       .section h2 { font-size: 25px; }
       .moods { grid-template-columns: repeat(3, 1fr); gap: 18px 10px; }
       .points { grid-template-columns: 1fr; gap: 22px; }
-      .scratch { grid-template-columns: 1fr; gap: 28px; text-align: center; }
-      .scratch video { max-width: 260px; margin: 0 auto; }
-      .scratch p { margin-left: auto; margin-right: auto; }
+      .demo { grid-template-columns: 1fr; padding: 24px; gap: 24px; }
+      .demo video { max-width: 280px; margin: 0 auto; }
+      .demo h2 { font-size: 25px; }
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
@@ -372,6 +377,23 @@
   </header>
 
   <main>
+    <!-- ===== LE MOOD À GRATTER (même bloc que sur la page presse) ===== -->
+    <section class="section" id="a-gratter">
+      <div class="demo-wrap">
+        <div class="demo">
+          <video src="/presse/assets/moudie-mood-a-gratter-demo.mp4" poster="/presse/assets/moudie-mood-a-gratter-demo.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Démonstration d'un mood vidéo à gratter"></video>
+          <div>
+            <div class="bar"></div>
+            <h2>Le mood à gratter, la fonction préférée des utilisateurs</h2>
+            <p>On partage son humeur avec une photo ou une vidéo ronde de 3 secondes, et on choisit de la rendre «&nbsp;à gratter&nbsp;». Le proche qui la reçoit gratte l'écran du doigt&nbsp;: l'image apparaît peu à peu, et un petit jingle salue la découverte.</p>
+            <p>On ne fait pas défiler l'humeur de ses proches, on la découvre.</p>
+            <a class="dl" href="/presse/assets/moudie-mood-a-gratter-demo.mp4" download>Télécharger la vidéo (MP4, 9:16)</a>
+            <small>Vidéo de démonstration, avec le son&nbsp;: activez-le pour entendre le jingle.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ===== PRÉSENTATION ===== -->
     <section class="section" id="presentation">
       <div class="container">
@@ -388,19 +410,6 @@
         <li><img src="/presse/assets/mood-pyjama.png" alt="Humeur Pyjama" width="104" height="104" loading="lazy" /><span>Pyjama</span></li>
       </ul>
       <p class="moods-note">44 humeurs illustrées, plus celle que tu inventes.</p>
-    </section>
-
-    <!-- ===== LE MOOD À GRATTER ===== -->
-    <section class="section" id="a-gratter">
-      <div class="scratch">
-        <video src="/presse/assets/moudie-mood-a-gratter-demo.mp4" poster="/presse/assets/moudie-mood-a-gratter-demo.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Démonstration d'un mood vidéo à gratter"></video>
-        <div>
-          <h2>Ton mood, <span class="grad-txt">à gratter</span>.</h2>
-          <p>Ajoute une photo ou une vidéo ronde de 3 secondes à ton mood, et rends-la <strong>à gratter</strong>. Tes proches grattent l'écran du doigt, l'image apparaît peu à peu, et le jingle Moudie salue la découverte.</p>
-          <p>On ne fait pas défiler l'humeur de ses proches&nbsp;: on la découvre.</p>
-          <small>Vidéo de démonstration. Active le son pour entendre le jingle.</small>
-        </div>
-      </div>
     </section>
 
     <!-- ===== COMMENT ÇA MARCHE ===== -->
