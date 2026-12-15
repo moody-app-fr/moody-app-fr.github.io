@@ -64,6 +64,12 @@ h2 { font-size:clamp(26px,3.4vw,36px); line-height:1.15; letter-spacing:-.6px; c
 .ecrans a { text-decoration:none; color:var(--nuit); font-size:14px; }
 .ecrans img { border-radius:20px; box-shadow:0 10px 24px rgba(22,21,43,.18); margin-bottom:12px; }
 .ecrans b { display:block; }
+.demo { display:grid; grid-template-columns:300px 1fr; gap:48px; align-items:center; margin-top:56px; background:var(--nuit); color:#fff; border-radius:24px; padding:36px; }
+.demo video { width:100%; border-radius:18px; background:#0F0A1A; }
+.demo h3 { font-size:24px; line-height:1.2; margin-bottom:12px; }
+.demo p { color:#D9D3F5; margin-bottom:14px; }
+.demo .liens a { color:var(--orange); }
+.demo small { display:block; color:#8C86AE; font-size:13px; margin-top:6px; }
 .ecrans span { color:var(--gris); font-size:13px; line-height:1.4; display:block; }
 .logos { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
 .logo-carte { border-radius:18px; overflow:hidden; border:1.5px solid var(--ligne); }
@@ -109,6 +115,8 @@ footer .cols a:hover { text-decoration:underline; }
   .logos, footer .cols { grid-template-columns:1fr; }
   .retombee { grid-template-columns:1fr; gap:8px; }
   .ecrans { grid-template-columns:repeat(2,1fr); }
+  .demo { grid-template-columns:1fr; padding:24px; gap:24px; }
+  .demo video { max-width:300px; margin:0 auto; }
   .fondateur img { max-width:340px; }
   .btn.secondaire { margin:12px 0 0; }
   section { padding:60px 0; }
@@ -170,6 +178,7 @@ footer .cols a:hover { text-decoration:underline; }
         <div>
           <h3>« Moudie, l'application qui donne envie de se retrouver »</h3>
           <p>Le magazine du Chesnay-Rocquencourt présente Moudie, imaginée dans la ville par un père de quatre enfants, à l'approche de Noël : partager son humeur avec ses proches, puis se retrouver pour de bon grâce à la fonction « Se retrouver ». « Moudie, c'est le réseau social qui ne vous demande pas d'être parfait. »</p>
+          <a href="assets/le-chesnaycourtois-moudie-dec2026.pdf" target="_blank" rel="noopener">Lire l'article (PDF)</a>
         </div>
       </div>
       <div class="retombee">
@@ -203,6 +212,18 @@ footer .cols a:hover { text-decoration:underline; }
       <a href="assets/moudie-ecran-4-se-retrouver.jpg" download><img src="assets/moudie-ecran-4-se-retrouver.jpg" alt="Fonction Se retrouver" loading="lazy"><b>Se retrouver</b><span>Un point de rendez-vous et le trajet de chacun.</span></a>
       <a href="assets/moudie-ecran-5-mood-du-monde.jpg" download><img src="assets/moudie-ecran-5-mood-du-monde.jpg" alt="Carte du mood du monde" loading="lazy"><b>Le mood du monde</b><span>Les humeurs partagées dans les dernières 24 heures.</span></a>
       <a href="assets/moudie-ecran-2-connexion.jpg" download><img src="assets/moudie-ecran-2-connexion.jpg" alt="Écran de connexion" loading="lazy"><b>Bienvenue</b><span>Le 1er réseau social non performatif limité à 50 contacts.</span></a>
+    </div>
+
+    <div class="demo" id="a-gratter">
+      <video src="assets/moudie-mood-a-gratter-demo.mp4" poster="assets/moudie-mood-a-gratter-demo.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Démonstration d'un mood vidéo à gratter"></video>
+      <div>
+        <div class="bar grad"></div>
+        <h3>Le mood à gratter, la fonction préférée des utilisateurs</h3>
+        <p>On partage son humeur avec une photo ou une vidéo ronde de 3 secondes, et on choisit de la rendre « à gratter ». Le proche qui la reçoit gratte l'écran du doigt : l'image apparaît peu à peu, et un petit jingle salue la découverte.</p>
+        <p>On ne fait pas défiler l'humeur de ses proches, on la découvre.</p>
+        <div class="liens"><a href="assets/moudie-mood-a-gratter-demo.mp4" download>Télécharger la vidéo (MP4, 9:16)</a></div>
+        <small>Vidéo de démonstration, avec le son : activez-le pour entendre le jingle.</small>
+      </div>
     </div>
   </div>
 </section>
